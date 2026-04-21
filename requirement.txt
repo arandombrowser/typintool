@@ -1,0 +1,67 @@
+TypinTool Requirements and Dependencies
+======================================
+
+System Requirements
+-------------------
+- Git
+- Node.js 18+ recommended
+- npm 9+ recommended
+- Rust stable toolchain
+- Cargo
+- Internet access during first-time dependency installation
+
+Windows-Specific Requirements
+-----------------------------
+- Windows 10 or Windows 11
+- Microsoft C++ Build Tools / Visual Studio Build Tools for Rust on Windows
+- Microsoft Edge WebView2 Runtime
+
+macOS-Specific Requirements
+---------------------------
+- macOS with Xcode Command Line Tools installed
+- `xcode-select --install`
+- Accessibility permission for input simulation
+- Homebrew recommended for installing Node.js if it is not already present
+- Author note: macOS support is documented but not verified on a real Mac workstation yet
+
+Project Frontend Dependencies
+-----------------------------
+- @tauri-apps/api ^1.5.0
+- vue ^3.3.4
+
+Project Frontend Dev Dependencies
+---------------------------------
+- @tauri-apps/cli 1.5.6
+- @vitejs/plugin-vue ^4.3.4
+- vite ^4.4.9
+
+Rust Dependencies
+-----------------
+- tauri 1.5.2
+- tauri-build 1.5.0
+- serde 1.0 with derive
+- serde_json 1.0
+- enigo 0.1.2
+- rand 0.8.5
+
+Repository Files Used for Dependency Definitions
+------------------------------------------------
+- package.json
+- package-lock.json
+- src-tauri/Cargo.toml
+- src-tauri/Cargo.lock
+
+Common Setup Commands
+---------------------
+- npm install
+- cargo fetch --manifest-path .\src-tauri\Cargo.toml
+- npm run tauri:dev
+- npm run tauri:build
+
+macOS-Oriented Setup Commands
+-----------------------------
+- xcode-select --install
+- brew install node
+- curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
+- chmod +x ./scripts/setup-macos.sh
+- ./scripts/setup-macos.sh
